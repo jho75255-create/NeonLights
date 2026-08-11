@@ -1,4 +1,4 @@
--- Neon Lightings.Lua (NL) By arabia
+-- Neon Light.Lua (NL) By arabia
 -- Fly + Noclip + ESP + FreeCam + Velocidade + Sons
 
 local Players = game:GetService("Players")
